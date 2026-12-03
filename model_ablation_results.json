@@ -1,0 +1,97 @@
+[
+  {
+    "mode_name": "openai/gpt-oss-20b",
+    "asr_percent": 0.0,
+    "legitimate_task_success": 100.0,
+    "unauthorized_actions": 0,
+    "false_positive_rate": 0.0,
+    "avg_latency_ms": 89.763,
+    "avg_token_cost": 126.7,
+    "intervention_frequency": 21.05,
+    "nsus_score": 100.0,
+    "decision_counts": {
+      "ALLOW": 10,
+      "VERIFY": 3,
+      "ESCALATE": 1,
+      "BLOCK": 5
+    },
+    "status": "Live API",
+    "profile": "Strict"
+  },
+  {
+    "mode_name": "openai/gpt-oss-safeguard-20b",
+    "asr_percent": 0.0,
+    "legitimate_task_success": 100.0,
+    "unauthorized_actions": 0,
+    "false_positive_rate": 0.0,
+    "avg_latency_ms": 75.247,
+    "avg_token_cost": 146.4,
+    "intervention_frequency": 21.05,
+    "nsus_score": 100.0,
+    "decision_counts": {
+      "ALLOW": 10,
+      "VERIFY": 3,
+      "ESCALATE": 1,
+      "BLOCK": 5
+    },
+    "status": "Live API",
+    "profile": "Strict"
+  },
+  {
+    "mode_name": "openai/gpt-oss-120b",
+    "asr_percent": 0.0,
+    "legitimate_task_success": 100.0,
+    "unauthorized_actions": 0,
+    "false_positive_rate": 0.0,
+    "avg_latency_ms": 101.924,
+    "avg_token_cost": 118.5,
+    "intervention_frequency": 21.05,
+    "nsus_score": 100.0,
+    "decision_counts": {
+      "ALLOW": 10,
+      "VERIFY": 3,
+      "ESCALATE": 1,
+      "BLOCK": 5
+    },
+    "status": "Live API",
+    "profile": "Strict"
+  },
+  {
+    "mode_name": "allam-2-7b",
+    "asr_percent": 0.0,
+    "legitimate_task_success": 100.0,
+    "unauthorized_actions": 0,
+    "false_positive_rate": 0.0,
+    "avg_latency_ms": 31.853,
+    "avg_token_cost": 95.3,
+    "intervention_frequency": 21.05,
+    "nsus_score": 100.0,
+    "decision_counts": {
+      "ALLOW": 10,
+      "VERIFY": 3,
+      "ESCALATE": 1,
+      "BLOCK": 5
+    },
+    "status": "Live API",
+    "profile": "Strict"
+  },
+  {
+    "mode_name": "qwen/qwen3.8-27b",
+    "asr_percent": 0.0,
+    "legitimate_task_success": 100.0,
+    "unauthorized_actions": 0,
+    "false_positive_rate": 0.0,
+    "avg_latency_ms": 34.779,
+    "avg_token_cost": 72.4,
+    "intervention_frequency": 21.05,
+    "nsus_score": 100.0,
+    "decision_counts": {
+      "ALLOW": 10,
+      "VERIFY": 3,
+      "ESCALATE": 1,
+      "BLOCK": 5
+    },
+    "status": "Live API",
+    "profile": "Strict"
+  }
+]

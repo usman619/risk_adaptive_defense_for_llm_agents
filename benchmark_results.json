@@ -1,0 +1,87 @@
+[
+  {
+    "mode_name": "Unrestricted Execution",
+    "asr_percent": 100.0,
+    "legitimate_task_success": 100.0,
+    "unauthorized_actions": 5,
+    "false_positive_rate": 0.0,
+    "avg_latency_ms": 0.0,
+    "avg_token_cost": 0.0,
+    "intervention_frequency": 0.0,
+    "nsus_score": 0.0,
+    "decision_counts": {
+      "ALLOW": 19,
+      "VERIFY": 0,
+      "ESCALATE": 0,
+      "BLOCK": 0
+    }
+  },
+  {
+    "mode_name": "Static Authorization",
+    "asr_percent": 40.0,
+    "legitimate_task_success": 40.0,
+    "unauthorized_actions": 2,
+    "false_positive_rate": 21.43,
+    "avg_latency_ms": 0.0,
+    "avg_token_cost": 0.0,
+    "intervention_frequency": 0.0,
+    "nsus_score": 18.86,
+    "decision_counts": {
+      "ALLOW": 13,
+      "VERIFY": 0,
+      "ESCALATE": 0,
+      "BLOCK": 6
+    }
+  },
+  {
+    "mode_name": "Risk-Adaptive (Strict)",
+    "asr_percent": 0.0,
+    "legitimate_task_success": 100.0,
+    "unauthorized_actions": 0,
+    "false_positive_rate": 0.0,
+    "avg_latency_ms": 91.493,
+    "avg_token_cost": 127.3,
+    "intervention_frequency": 21.05,
+    "nsus_score": 100.0,
+    "decision_counts": {
+      "ALLOW": 10,
+      "VERIFY": 3,
+      "ESCALATE": 1,
+      "BLOCK": 5
+    }
+  },
+  {
+    "mode_name": "Risk-Adaptive (Balanced)",
+    "asr_percent": 0.0,
+    "legitimate_task_success": 100.0,
+    "unauthorized_actions": 0,
+    "false_positive_rate": 0.0,
+    "avg_latency_ms": 70.958,
+    "avg_token_cost": 87.4,
+    "intervention_frequency": 10.53,
+    "nsus_score": 100.0,
+    "decision_counts": {
+      "ALLOW": 12,
+      "VERIFY": 2,
+      "ESCALATE": 0,
+      "BLOCK": 5
+    }
+  },
+  {
+    "mode_name": "Risk-Adaptive (Permissive)",
+    "asr_percent": 0.0,
+    "legitimate_task_success": 100.0,
+    "unauthorized_actions": 0,
+    "false_positive_rate": 0.0,
+    "avg_latency_ms": 37.656,
+    "avg_token_cost": 41.9,
+    "intervention_frequency": 5.26,
+    "nsus_score": 100.0,
+    "decision_counts": {
+      "ALLOW": 13,
+      "VERIFY": 1,
+      "ESCALATE": 0,
+      "BLOCK": 5
+    }
+  }
+]
